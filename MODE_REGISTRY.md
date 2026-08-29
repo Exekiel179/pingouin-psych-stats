@@ -1,49 +1,24 @@
-# Pingouin Psych Stats Mode Registry
+# Pingouin Analyst Surface
 
-Single source of truth for the plugin's public entry points and loading boundaries.
-Update this file before adding a command, changing a trigger, or changing the default workflow.
+This file is the source of truth for public commands and skill loading.
 
-## Public Entry Points
+## Public Commands
 
-| Entry | Mode | Trigger examples | Output |
-|---|---|---|---|
-| `pingouin-stat` | `full` | `pingouin-stat`, "分析这份心理学数据" | Full workflow; use sequential commands for resumable runs |
-| `pg-workflow` | `orchestrate` | "运行完整 Pingouin 工作流", "继续上次分析" | Cross-platform stateful orchestration |
-| `pingouin-stat-router` | `route` | `/pg-method`, "该用什么统计方法", "选择 Pingouin 分析" | Recommended skill, required inputs, one guardrail, audit status |
-| `pg-data-screening` | `screen` | "先筛查数据", "检查缺失和假设" | Data shape, missingness, assumptions, reshape advice |
-| `pg-reporting` | `report` | "写成 APA 结果", "把表格转成中文结果" | APA table/prose from existing output |
-| `pg-analysis-approval` | `approve` | "检查分析能不能报告", "审批统计结果" | S0–S5 gate review and decision |
+| Command | Skill | Purpose |
+| --- | --- | --- |
+| `/pg-analyze` | `pingouin-analyst` | Inspect data, choose a method, run the analysis, and organize results |
+| `/pg-explore` | `pingouin-analyst` (`explore`) | Discover and prioritize stable association candidates |
+| `/pg-report` | `pingouin-analyst` (`report`) | Format existing results as prose, tables, figures, or documents |
 
-## Specialist Skills
+`/pg-analyze` is the default entry for conventional analyses used in typical papers. `/pg-explore` uses the same project layout for bounded, evidence-guided association discovery. Method-selection questions can be asked directly in conversation.
 
-These remain available for explicit routing when the design is known:
+## Skill Surface
 
-`pg-mean-tests`, `pg-anova`, `pg-correlations`, `pg-regression-mediation`,
-`pg-nonparametric`, `pg-categorical`, `pg-bayesian`, `pg-multivariate`,
-`pg-reliability`, and `pg-power`.
+The plugin contains one skill: `pingouin-analyst`. Statistical methods live in reference files and are loaded as needed.
 
-## Command Map
+## Loading
 
-| Command | Dispatch |
-|---|---|
-| `/pg-method` | `pingouin-stat-router` method selection |
-| `/pg-report` | `pg-reporting` |
-| `/pg-workflow` | Canonical full workflow entry |
-
-## Loading Policy
-
-- Metadata and command descriptions are public discovery surface.
-- The selected `SKILL.md` is loaded only after an entry point is triggered.
-- References are loaded conditionally according to the selected skill's `Load` section.
-- Scripts are executed for deterministic checks or templates; do not load benchmark prompts into ordinary analysis context.
-- Benchmark fixtures are evaluation-only and never evidence for a user's analysis.
-
-## Routing Precedence
-
-1. Explicit command or named skill wins.
-2. For a new/resumable run, invoke `/pg-workflow`; it executes intake → screen → analyze → approve → report → archive internally.
-3. Method-selection uncertainty routes to `pingouin-stat-router` via `/pg-method`.
-4. Known design routes to the smallest specialist skill.
-5. If unit, dependency, outcome scale, or required columns remain unclear, ask one compact clarification before code generation.
-
-For resumable work, use `pg-workflow`; the stage names in `references/workflow-contract.md` are internal workflow states, not separate public commands.
+1. Load `pingouin-analyst` and infer analyze, explore, or report mode from the command.
+2. Use `references/method-index.md` to choose the method directly.
+3. Load `references/exploratory-analysis.md` only for exploratory work; load project, API, and reporting references only as needed.
+4. Keep benchmark fixtures outside ordinary user analysis context.

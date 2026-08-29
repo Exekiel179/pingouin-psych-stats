@@ -19,7 +19,7 @@ The task is not only "run a statistical test." Each item asks the model to recon
 - `tasks/<task_id>/context.md`: benchmark context and anti-hallucination rule.
 - `tasks/<task_id>/gold_rubric.md`: scoring rubric.
 - `prompts/baseline/*.md`: baseline prompts.
-- `prompts/plugin_guided/*.md`: prompts requiring `$pingouin-stat` and `$pg-analysis-approval`.
+- `prompts/plugin_guided/*.md`: prompts requiring `$pingouin-analyst`.
 
 ## Task Status
 

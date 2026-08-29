@@ -17,7 +17,7 @@
 - Experimental design: Developmental eye-tracking dataset; inspect task, age groups, repeated trials, and participant IDs.
 - Analysis type: developmental gaze-behavior analysis
 - Variables needed: Age/development predictor, gaze outcome, participant/trial identifiers.
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

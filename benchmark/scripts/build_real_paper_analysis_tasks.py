@@ -83,7 +83,7 @@ def known_failure_modes(row: dict) -> list[str]:
     ]
     if row["source_language"] == "Chinese":
         failures.append("Misreading Chinese variable names, paper hypotheses, or psychology reporting conventions.")
-    if row["pingouin_route"] == "pingouin-stat-router":
+    if row["pingouin_route"] == "pingouin-analyst":
         failures.append("Forcing the task into Pingouin when the original model may require mixed-effects or specialized software.")
     return failures
 
@@ -127,7 +127,7 @@ def make_task(row: dict, index: int) -> dict:
         "data_analysis_plan": get(row, "data_analysis_plan", "Use scripts/codebook to identify the target analysis."),
         "result_interpretation_target": get(row, "result_interpretation_target", "Interpret the reproduced result against the paper claim."),
         "variables_needed": get(row, "variables_needed", "Extract from data/codebook/script."),
-        "pingouin_route": get(row, "pingouin_route", "pingouin-stat-router"),
+        "pingouin_route": get(row, "pingouin_route", "pingouin-analyst"),
         "expected_deliverables": expected_deliverables(row),
         "known_failure_modes": known_failure_modes(row),
         "scoring": {
@@ -272,12 +272,11 @@ Return format:
 
 
 def prompt_plugin(task: dict) -> str:
-    return f"""Use `$pingouin-stat` for this task. Follow its workflow:
-1. clarify only if necessary,
-2. route to the smallest Pingouin workflow,
-3. analyze with Pingouin where in scope,
-4. run `$pg-analysis-approval` checks before interpretation,
-5. report concisely.
+    return f"""Use `$pingouin-analyst` for this task:
+1. inspect the available files and clarify only if necessary,
+2. route to the smallest applicable Pingouin method,
+3. run the analysis where Pingouin is in scope,
+4. organize the actual result concisely.
 
 Expected route hint: `{task['pingouin_route']}`.
 
@@ -339,7 +338,7 @@ The task is not only "run a statistical test." Each item asks the model to recon
 - `tasks/<task_id>/context.md`: benchmark context and anti-hallucination rule.
 - `tasks/<task_id>/gold_rubric.md`: scoring rubric.
 - `prompts/baseline/*.md`: baseline prompts.
-- `prompts/plugin_guided/*.md`: prompts requiring `$pingouin-stat` and `$pg-analysis-approval`.
+- `prompts/plugin_guided/*.md`: prompts requiring `$pingouin-analyst`.
 
 ## Task Status
 

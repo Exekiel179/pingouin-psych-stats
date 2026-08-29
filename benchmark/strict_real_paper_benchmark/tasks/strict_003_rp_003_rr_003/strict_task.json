@@ -7,7 +7,7 @@
   "doi": "10.1080/23743603.2016.1273647",
   "repository_url": "https://osf.io/aqi5j/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "other",

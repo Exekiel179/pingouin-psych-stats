@@ -17,7 +17,7 @@
 - Experimental design: Visual working-memory experiment; inspect methods for condition structure and repeated-measures design.
 - Analysis type: visual working-memory group/condition analysis
 - Variables needed: Outcome accuracy/recall, condition/grouping variables, participant ID.
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

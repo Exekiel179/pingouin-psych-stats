@@ -17,7 +17,7 @@
 - Experimental design: 可能为多因素实验；需核验因素水平、组间/组内结构、操纵检查和因变量。
 - Analysis type: factorial experiment / interaction
 - Variables needed: 对立证据条件、因果强度条件、信念评分/变化量、被试 ID。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pingouin Analyst"
+  short_description: "Run paper analyses or find stable associations"
+  brand_color: "#1F7665"
+  default_prompt: "Use $pingouin-analyst to create a complete analysis project, analyze my dataset with Pingouin, and organize the results."
+policy:
+  allow_implicit_invocation: true

@@ -89,6 +89,20 @@ pg.qqplot(df["score"], dist="norm")               # normality Q-Q plot (needs ma
 
 Use assumption checks as diagnostics, not mechanical pass/fail gates. For large samples, small deviations can be significant.
 
+## Plotting
+
+Pingouin includes a small set of analysis-specific plotting helpers, not a general statistical graphics layer:
+
+```python
+pg.qqplot(x, dist="norm")
+pg.plot_paired(data=df, dv="score", within="time", subject="id")
+pg.plot_rm_corr(data=df, x="x", y="y", subject="id")
+pg.plot_blandaltman(x, y)
+pg.plot_circmean(angles)
+```
+
+These functions return matplotlib axes and can be styled and saved with matplotlib. Inspect the installed version before use: Pingouin 0.6 removed `plot_shift`, while older installations may still expose it. Use seaborn/matplotlib for group distributions, interaction plots, ordinary regression plots, categorical proportions, and other main figures that Pingouin does not implement.
+
 ## Multivariate
 
 ```python

@@ -7,7 +7,7 @@
   "doi": "10.1016/j.jrp.2017.04.001",
   "repository_url": "https://osf.io/wb6vc/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "script",

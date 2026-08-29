@@ -7,7 +7,7 @@
   "doi": "10.1016/j.jrp.2017.10.005",
   "repository_url": "https://osf.io/hr7vx/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "doc",

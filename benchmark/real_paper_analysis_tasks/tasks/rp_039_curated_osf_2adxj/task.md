@@ -17,7 +17,7 @@
 - Experimental design: Inspect paper and repository for sample, measures, and correlational or experimental structure.
 - Analysis type: correlation / robustness analysis
 - Variables needed: Correlation variables and correction family from the script.
-- Planned Pingouin route: `pg-correlations`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

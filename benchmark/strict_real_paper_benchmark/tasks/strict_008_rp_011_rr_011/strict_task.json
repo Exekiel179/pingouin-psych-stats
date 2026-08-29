@@ -7,7 +7,7 @@
   "doi": "10.3389/fpsyg.2015.00494",
   "repository_url": "https://osf.io/uszvx/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "data",

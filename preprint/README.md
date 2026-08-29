@@ -1,7 +1,7 @@
 # Preprint workspace
 
-This directory contains the system-description preprint for `pingouin-psych-stats`.
+This directory contains the software-description manuscript for `pingouin-analyst`.
 
-- `pingouin-psych-stats-preprint.md`: Chinese-first manuscript with English title and abstract.
-- The manuscript is a descriptive software paper, not a publication-grade benchmark report.
-- Claims about correctness, time savings, or user benefit must be supported by a future controlled evaluation before submission.
+- `pingouin-analyst-preprint.md`: Chinese-first manuscript with an English title and abstract.
+- The manuscript describes a lightweight domain-skill plugin, not a new general agent architecture.
+- Claims about analysis speed, correctness, or researcher benefit require task-level benchmark or user-study evidence before submission.

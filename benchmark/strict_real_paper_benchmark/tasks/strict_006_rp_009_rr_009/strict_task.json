@@ -7,7 +7,7 @@
   "doi": "10.3389/fpsyg.2014.00786",
   "repository_url": "https://osf.io/ivfu6/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "doc",

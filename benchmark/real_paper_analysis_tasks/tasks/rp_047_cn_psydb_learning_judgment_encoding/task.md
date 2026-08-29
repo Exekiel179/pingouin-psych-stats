@@ -17,7 +17,7 @@
 - Experimental design: 老化与记忆实验；需核验年龄组为组间因素，编码/材料/再认类型是否为组内因素。
 - Analysis type: mixed ANOVA / aging cognition
 - Variables needed: 年龄组、编码方式、材料类型、再认类型、正确率/d-prime、被试 ID。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

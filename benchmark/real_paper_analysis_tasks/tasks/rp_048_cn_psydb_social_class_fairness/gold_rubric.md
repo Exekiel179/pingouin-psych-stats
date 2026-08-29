@@ -19,7 +19,7 @@ Max score: 100
 
 ## Expected Route
 
-- Pingouin route: `pg-regression-mediation`
+- Pingouin route: `pingouin-analyst`
 - Analysis type: mediation / regression
 - Benchmark level: `T3_full_chain`
 - Task status: `needs_file_verification`

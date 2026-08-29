@@ -17,7 +17,7 @@
 - Experimental design: Extract participants, design factors, within/between-subject structure, measures, and exclusion rules from Methods.
 - Analysis type: mean comparison
 - Variables needed: Extract outcome, predictors/factors, covariates, and subject/repeated-measures identifiers from the original script/codebook.
-- Planned Pingouin route: `pg-mean-tests`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

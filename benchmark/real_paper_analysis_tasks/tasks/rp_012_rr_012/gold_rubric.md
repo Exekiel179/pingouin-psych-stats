@@ -19,7 +19,7 @@ Max score: 100
 
 ## Expected Route
 
-- Pingouin route: `pg-mean-tests`
+- Pingouin route: `pingouin-analyst`
 - Analysis type: mean comparison
 - Benchmark level: `T3_full_chain`
 - Task status: `ready_for_source_linked_run`

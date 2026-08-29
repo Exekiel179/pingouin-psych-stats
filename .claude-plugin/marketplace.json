@@ -1,25 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "pingouin-stats",
-  "description": "Safety-first Pingouin workflows for psychology statistics: assumption checks, S0–S5 supervision gates, reproducible Python, and APA-style reporting.",
-  "owner": {
-    "name": "Exekiel179",
-    "url": "https://github.com/Exekiel179"
-  },
+  "name": "pingouin-analyst",
+  "description": "One agent skill for conventional analysis and evidence-guided association discovery with Pingouin.",
+  "owner": { "name": "Exekiel179", "url": "https://github.com/Exekiel179" },
   "plugins": [
     {
-      "name": "pingouin-psych-stats",
+      "name": "pingouin-analyst",
       "source": "./",
-      "description": "Small, safety-first Pingouin workflows for psychology statistics — assumption checks, S0–S5 supervision gates, reproducible Python, and APA-style reporting.",
-      "author": {
-        "name": "Local Research Tools"
-      },
-      "keywords": [
-        "pingouin",
-        "psychology",
-        "statistics",
-        "apa"
-      ]
+      "description": "Run conventional analyses or discover stable association candidates with Pingouin.",
+      "author": { "name": "Local Research Tools" },
+      "keywords": ["pingouin", "psychology", "statistics", "apa"]
     }
   ]
 }

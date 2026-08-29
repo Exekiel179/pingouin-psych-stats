@@ -17,7 +17,7 @@
 - Experimental design: Extract participants, design factors, within/between-subject structure, measures, and exclusion rules from Methods.
 - Analysis type: reproduce main inferential result
 - Variables needed: Extract outcome, predictors/factors, covariates, and subject/repeated-measures identifiers from the original script/codebook.
-- Planned Pingouin route: `pingouin-stat-router`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

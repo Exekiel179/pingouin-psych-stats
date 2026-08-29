@@ -17,7 +17,7 @@
 - Experimental design: 情绪认知实验；需核验情绪条件、任务条件、RT 清洗规则和重复测量结构。
 - Analysis type: repeated-measures ANOVA / reaction-time analysis
 - Variables needed: 情绪条件、任务条件、RT/正确率、被试 ID、试次筛选字段。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

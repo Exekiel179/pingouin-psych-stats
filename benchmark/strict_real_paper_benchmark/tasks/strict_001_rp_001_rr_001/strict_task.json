@@ -7,7 +7,7 @@
   "doi": "10.1080/23743603.2017.1341186",
   "repository_url": "https://osf.io/pke79/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "data",

@@ -20,56 +20,56 @@ Total candidates: 50
 
 | # | Status | Journal | Paper | Repository | Task | Route |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `verified` | Comprehensive Results in Social Psychology | [Keller 2017 registered report](https://doi.org/10.1080/23743603.2017.1341186) | [OSF](https://osf.io/pke79/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 2 | `verified` | Comprehensive Results in Social Psychology | [McCarthy 2017 registered report](https://doi.org/10.1080/23743603.2017.1378071) | [OSF](https://osf.io/ptmn6/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 3 | `verified` | Comprehensive Results in Social Psychology | [Whillans 2017 registered report](https://doi.org/10.1080/23743603.2016.1273647) | [OSF](https://osf.io/aqi5j/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-stat-router` |
-| 4 | `verified` | Comprehensive Results in Social Psychology | [Dwyer 2017 registered report](https://doi.org/10.1080/23743603.2017.1376580) | [OSF](https://osf.io/23fd7/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 5 | `verified` | Comprehensive Results in Social Psychology | [Jackson 2017 registered report](https://doi.org/10.1080/23743603.2017.1341178) | [OSF](https://osf.io/g85ep/?view_only=a4bc9c796ae347b08c4188251cebfe85) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 6 | `verified` | Comprehensive Results in Social Psychology | [Wessler 2017 registered report](https://doi.org/10.1080/23743603.2017.1288877) | [OSF](https://osf.io/ujer3/?view_only=5116f5cbd8804621a9426fa0be254d98) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 7 | `verified` | Experimental Psychology | [Ernst 2018 registered report](https://doi.org/10.1027/1618-3169/a000402) | [OSF](https://osf.io/j658h/) | Reproduce one main inferential result from the published Registered Report using the shared data and JASP script. | `pingouin-stat-router` |
-| 8 | `verified` | Frontier in Psychology | [Van 't Veer 2017 registered report](https://doi.org/10.3389/fpsyg.2015.00672) | [OSF](https://osf.io/qxacd/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-stat-router` |
-| 9 | `verified` | Frontiers in Psychology | [Steegen 2014 registered report](https://doi.org/10.3389/fpsyg.2014.00786) | [OSF](https://osf.io/ivfu6/) | Reproduce one main inferential result from the published Registered Report using the shared data and matlab script. | `pingouin-stat-router` |
-| 10 | `verified` | Frontiers in Psychology | [Voorspoels 2014 registered report](https://doi.org/10.3389/fpsyg.2014.01035) | [OSF](https://osf.io/vnhrm/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 11 | `verified` | Frontiers in Psychology | [Wagenmakers 2015 registered report](https://doi.org/10.3389/fpsyg.2015.00494) | [OSF](https://osf.io/uszvx/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 12 | `verified` | Journal of European Psychology Students | [Kvetnaya 2018 registered report](https://doi.org/10.5334/jeps.450) | [OSF](https://osf.io/hba2p/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pg-mean-tests` |
-| 13 | `verified` | Journal of Media Psychology | [Breuer, 2017 registered report](https://doi.org/10.1027/1864-1105/a000209) | [OSF](https://osf.io/7cjd6/) | Reproduce one main inferential result from the published Registered Report using the shared data and JASP script. | `pingouin-stat-router` |
-| 14 | `verified` | Journal of Media Psychology | [Van der Zee, 2017 registered report](https://doi.org/10.1027/1864-1105/a000208) | [OSF](https://osf.io/bhcyq/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 15 | `verified` | Journal of Research in Personality | [Campbell 2017 registered report](https://doi.org/10.1016/j.jrp.2017.04.001) | [OSF](https://osf.io/wb6vc/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 16 | `verified` | Social Psychology | [Müller 2014 registered report](https://doi.org/10.1027/1864-9335/a000183) | [OSF](https://osf.io/tv8ai/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 17 | `verified` | Social Psychology | [Brandt 2014 registered report](https://doi.org/10.1027/1864-9335/a000191) | [OSF](https://osf.io/seqgd/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 18 | `verified` | Social Psychology | [Calin-Jageman 2014 registered report](https://doi.org/10.1027/1864-9335/a000190) | [OSF](https://osf.io/fsadm/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 19 | `verified` | Social Psychology | [IJzerman 2014 registered report](https://doi.org/10.1027/1864-9335/a000185) | [OSF](https://osf.io/nrbjz/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 20 | `verified` | Social Psychology | [Johnson 2014 registered report](https://doi.org/10.1027/1864-9335/a000186) | [OSF](https://osf.io/zwrxc/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 21 | `verified` | Social Psychology | [Vermeulen 2014 registered report](https://doi.org/10.1027/1864-9335/a000182) | [OSF](https://osf.io/ietwv/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 22 | `partial` | Comprehensive Results in Social Psychology | [Arpin 2017 registered report](https://doi.org/10.1080/23743603.2017.1358477) | [OSF](https://osf.io/4mwn3/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 23 | `partial` | Comprehensive Results in Social Psychology | [Brindley 2018 registered report](https://doi.org/10.1080/23743603.2018.1436939) | [OSF](https://osf.io/6bwmq/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 24 | `partial` | Comprehensive Results in Social Psychology | [Burger 2017 registered report](https://doi.org/10.1080/23743603.2017.1396185) | [Other repository](https://madata.bib.uni-mannheim.de/257/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 25 | `partial` | Comprehensive Results in Social Psychology | [Zickfeld, 2017 registered report](https://doi.org/10.1080/23743603.2017.1298356) | [OSF](https://osf.io/ynfk3/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 26 | `partial` | Frontiers in Psychology | [Evers 2014 registered report](https://doi.org/10.3389/fpsyg.2014.00875) | [OSF](https://osf.io/e6cr3/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-stat-router` |
-| 27 | `partial` | Journal of Media Psychology | [Ivory, 2017 registered report](https://doi.org/10.1027/1864-1105/a000210) | [OSF](https://osf.io/xpb7t/?view_only=f5d377bfa06b47fda1354e5b33737b51) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 28 | `partial` | Journal of Media Psychology | [Soliman , 2017 registered report](https://doi.org/10.1027/1864-1105/a000213) | [OSF](https://osf.io/snmpz/?view_only=14b7ae2e02454663bead8a8e1e480654) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 29 | `partial` | Journal of Research in Personality | [Weston 2018 registered report](https://doi.org/10.1016/j.jrp.2017.10.005) | [OSF](https://osf.io/hr7vx/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 30 | `partial` | Social Psychology | [Gibson 2014 registered report](https://doi.org/10.1027/1864-9335/a000184) | [OSF](https://osf.io/8q769/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 31 | `partial` | Social Psychology | [Lynott 2014 registered report](https://doi.org/10.1027/1864-9335/a000187) | [OSF](https://osf.io/gjt37/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 32 | `partial` | Frontiers in Psychology | [Rotteveel 2015 registered report](https://doi.org/10.3389/fpsyg.2015.00335) | [OSF](https://osf.io/e2ryf/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 33 | `partial` | Journal of Media Psychology | [Steinemann 2017 registered report](https://doi.org/10.1027/1864-1105/a000211) | [OSF](https://osf.io/7n65a/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 34 | `partial` | Royal Society Open Science | [Kuppuraj 2018 registered report](https://doi.org/10.1098/rsos.171678) | [OSF](https://osf.io/v2kws/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-stat-router` |
-| 35 | `partial` | Social Psychology | [Blanken 2014 registered report](https://doi.org/10.1027/1864-9335/a000189) | [OSF](https://osf.io/3cmz4/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 36 | `partial` | Social Psychology | [Nauts 2014 registered report](https://doi.org/10.1027/1864-9335/a000179) | [OSF](https://osf.io/snyb8/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-stat-router` |
-| 37 | `partial` | International Journal of Psychophysiology | [Frenken 2018 registered report](https://doi.org/10.1016/j.ijpsycho.2018.01.012) | [OSF](https://osf.io/wnbqg/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss, matlab script. | `pingouin-stat-router` |
-| 38 | `partial` | Journal of Experimental Psychology: General | [Object-based encoding constrains storage in visual working memory](https://osf.io/wjr7u/) | [OSF](https://osf.io/wjr7u/) | Reproduce a core condition effect in visual working memory storage. | `pg-anova` |
-| 39 | `verified` | Nature Human Behaviour | [Nature Human Behaviour Repro - Newson et al. (2025)](https://osf.io/2adxj/) | [OSF](https://osf.io/2adxj/) | Reproduce a reported correlation/robustness result from the shared spreadsheet and scripts. | `pg-correlations` |
-| 40 | `verified` | Nature Human Behaviour | [Robustness report: Arechar et al. (2023), Nature Human Behaviour](https://osf.io/7wgv2/) | [OSF](https://osf.io/7wgv2/) | Reproduce one robustness comparison using the shared CSV/R scripts. | `pingouin-stat-router` |
-| 41 | `needs_manual_check` | Nature Human Behaviour | [Protracted development of gaze behavior](https://doi.org/10.5281/zenodo.15672966) | [Zenodo](https://zenodo.org/records/15672966) | If scripts are present, reproduce one age/development effect in gaze behavior. | `pg-anova` |
-| 42 | `needs_manual_check` | 心理学报 | [汉语发展性阅读障碍儿童的正字法工作记忆加工缺陷](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 从研究问题出发，复原阅读障碍儿童与对照组在正字法工作记忆任务上的核心差异分析。 | `pg-anova` |
-| 43 | `needs_manual_check` | 心理学报 | [对立证据和因果关系强度对信念固着的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 根据研究问题重建对立证据和因果关系强度对信念固着的析因实验分析。 | `pg-anova` |
-| 44 | `needs_manual_check` | 心理学报 | [公益众筹中如何提高项目吸引力：项目图片情绪效价和内容信息的作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原图片情绪效价和内容信息对公益众筹项目吸引力的核心实验分析。 | `pg-anova` |
-| 45 | `needs_manual_check` | 心理学报 | [中文句子产生中语义和音韵编码的时间进程及交互作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 从研究问题出发复原语义/音韵编码时间进程的眼动或行为指标分析。 | `pingouin-stat-router` |
-| 46 | `needs_manual_check` | 心理学报 | [算术原则知识在成人数学认知中的作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原算术原则知识与成人数学认知表现之间的核心关系或组间差异分析。 | `pg-regression-mediation` |
-| 47 | `needs_manual_check` | 心理学报 | [编码方式和材料类型对不同年龄组项目再认和联结再认年老化的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原编码方式、材料类型和年龄组对项目/联结再认的核心混合设计分析。 | `pg-anova` |
-| 48 | `needs_manual_check` | 心理学报 | [社会阶层与公平规范的关系：心理权利的中介作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原社会阶层、心理权利与公平规范之间的中介分析。 | `pg-regression-mediation` |
-| 49 | `needs_manual_check` | 心理学报 | [工作记忆训练迁移效应的边界条件](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原训练组与控制组在前后测迁移任务上的核心交互分析。 | `pg-anova` |
-| 50 | `needs_manual_check` | 心理学报 | [情绪刺激对注意捕获或认知控制的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原情绪条件对注意或认知控制任务反应时/正确率的核心分析。 | `pg-anova` |
+| 1 | `verified` | Comprehensive Results in Social Psychology | [Keller 2017 registered report](https://doi.org/10.1080/23743603.2017.1341186) | [OSF](https://osf.io/pke79/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 2 | `verified` | Comprehensive Results in Social Psychology | [McCarthy 2017 registered report](https://doi.org/10.1080/23743603.2017.1378071) | [OSF](https://osf.io/ptmn6/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 3 | `verified` | Comprehensive Results in Social Psychology | [Whillans 2017 registered report](https://doi.org/10.1080/23743603.2016.1273647) | [OSF](https://osf.io/aqi5j/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-analyst` |
+| 4 | `verified` | Comprehensive Results in Social Psychology | [Dwyer 2017 registered report](https://doi.org/10.1080/23743603.2017.1376580) | [OSF](https://osf.io/23fd7/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 5 | `verified` | Comprehensive Results in Social Psychology | [Jackson 2017 registered report](https://doi.org/10.1080/23743603.2017.1341178) | [OSF](https://osf.io/g85ep/?view_only=a4bc9c796ae347b08c4188251cebfe85) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 6 | `verified` | Comprehensive Results in Social Psychology | [Wessler 2017 registered report](https://doi.org/10.1080/23743603.2017.1288877) | [OSF](https://osf.io/ujer3/?view_only=5116f5cbd8804621a9426fa0be254d98) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 7 | `verified` | Experimental Psychology | [Ernst 2018 registered report](https://doi.org/10.1027/1618-3169/a000402) | [OSF](https://osf.io/j658h/) | Reproduce one main inferential result from the published Registered Report using the shared data and JASP script. | `pingouin-analyst` |
+| 8 | `verified` | Frontier in Psychology | [Van 't Veer 2017 registered report](https://doi.org/10.3389/fpsyg.2015.00672) | [OSF](https://osf.io/qxacd/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-analyst` |
+| 9 | `verified` | Frontiers in Psychology | [Steegen 2014 registered report](https://doi.org/10.3389/fpsyg.2014.00786) | [OSF](https://osf.io/ivfu6/) | Reproduce one main inferential result from the published Registered Report using the shared data and matlab script. | `pingouin-analyst` |
+| 10 | `verified` | Frontiers in Psychology | [Voorspoels 2014 registered report](https://doi.org/10.3389/fpsyg.2014.01035) | [OSF](https://osf.io/vnhrm/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 11 | `verified` | Frontiers in Psychology | [Wagenmakers 2015 registered report](https://doi.org/10.3389/fpsyg.2015.00494) | [OSF](https://osf.io/uszvx/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 12 | `verified` | Journal of European Psychology Students | [Kvetnaya 2018 registered report](https://doi.org/10.5334/jeps.450) | [OSF](https://osf.io/hba2p/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 13 | `verified` | Journal of Media Psychology | [Breuer, 2017 registered report](https://doi.org/10.1027/1864-1105/a000209) | [OSF](https://osf.io/7cjd6/) | Reproduce one main inferential result from the published Registered Report using the shared data and JASP script. | `pingouin-analyst` |
+| 14 | `verified` | Journal of Media Psychology | [Van der Zee, 2017 registered report](https://doi.org/10.1027/1864-1105/a000208) | [OSF](https://osf.io/bhcyq/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 15 | `verified` | Journal of Research in Personality | [Campbell 2017 registered report](https://doi.org/10.1016/j.jrp.2017.04.001) | [OSF](https://osf.io/wb6vc/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 16 | `verified` | Social Psychology | [Müller 2014 registered report](https://doi.org/10.1027/1864-9335/a000183) | [OSF](https://osf.io/tv8ai/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 17 | `verified` | Social Psychology | [Brandt 2014 registered report](https://doi.org/10.1027/1864-9335/a000191) | [OSF](https://osf.io/seqgd/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 18 | `verified` | Social Psychology | [Calin-Jageman 2014 registered report](https://doi.org/10.1027/1864-9335/a000190) | [OSF](https://osf.io/fsadm/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 19 | `verified` | Social Psychology | [IJzerman 2014 registered report](https://doi.org/10.1027/1864-9335/a000185) | [OSF](https://osf.io/nrbjz/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 20 | `verified` | Social Psychology | [Johnson 2014 registered report](https://doi.org/10.1027/1864-9335/a000186) | [OSF](https://osf.io/zwrxc/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 21 | `verified` | Social Psychology | [Vermeulen 2014 registered report](https://doi.org/10.1027/1864-9335/a000182) | [OSF](https://osf.io/ietwv/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 22 | `partial` | Comprehensive Results in Social Psychology | [Arpin 2017 registered report](https://doi.org/10.1080/23743603.2017.1358477) | [OSF](https://osf.io/4mwn3/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 23 | `partial` | Comprehensive Results in Social Psychology | [Brindley 2018 registered report](https://doi.org/10.1080/23743603.2018.1436939) | [OSF](https://osf.io/6bwmq/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 24 | `partial` | Comprehensive Results in Social Psychology | [Burger 2017 registered report](https://doi.org/10.1080/23743603.2017.1396185) | [Other repository](https://madata.bib.uni-mannheim.de/257/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 25 | `partial` | Comprehensive Results in Social Psychology | [Zickfeld, 2017 registered report](https://doi.org/10.1080/23743603.2017.1298356) | [OSF](https://osf.io/ynfk3/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 26 | `partial` | Frontiers in Psychology | [Evers 2014 registered report](https://doi.org/10.3389/fpsyg.2014.00875) | [OSF](https://osf.io/e6cr3/) | Reproduce one main inferential result from the published Registered Report using the shared data and R, spss script. | `pingouin-analyst` |
+| 27 | `partial` | Journal of Media Psychology | [Ivory, 2017 registered report](https://doi.org/10.1027/1864-1105/a000210) | [OSF](https://osf.io/xpb7t/?view_only=f5d377bfa06b47fda1354e5b33737b51) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 28 | `partial` | Journal of Media Psychology | [Soliman , 2017 registered report](https://doi.org/10.1027/1864-1105/a000213) | [OSF](https://osf.io/snmpz/?view_only=14b7ae2e02454663bead8a8e1e480654) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 29 | `partial` | Journal of Research in Personality | [Weston 2018 registered report](https://doi.org/10.1016/j.jrp.2017.10.005) | [OSF](https://osf.io/hr7vx/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 30 | `partial` | Social Psychology | [Gibson 2014 registered report](https://doi.org/10.1027/1864-9335/a000184) | [OSF](https://osf.io/8q769/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 31 | `partial` | Social Psychology | [Lynott 2014 registered report](https://doi.org/10.1027/1864-9335/a000187) | [OSF](https://osf.io/gjt37/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 32 | `partial` | Frontiers in Psychology | [Rotteveel 2015 registered report](https://doi.org/10.3389/fpsyg.2015.00335) | [OSF](https://osf.io/e2ryf/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 33 | `partial` | Journal of Media Psychology | [Steinemann 2017 registered report](https://doi.org/10.1027/1864-1105/a000211) | [OSF](https://osf.io/7n65a/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 34 | `partial` | Royal Society Open Science | [Kuppuraj 2018 registered report](https://doi.org/10.1098/rsos.171678) | [OSF](https://osf.io/v2kws/) | Reproduce one main inferential result from the published Registered Report using the shared data and R script. | `pingouin-analyst` |
+| 35 | `partial` | Social Psychology | [Blanken 2014 registered report](https://doi.org/10.1027/1864-9335/a000189) | [OSF](https://osf.io/3cmz4/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 36 | `partial` | Social Psychology | [Nauts 2014 registered report](https://doi.org/10.1027/1864-9335/a000179) | [OSF](https://osf.io/snyb8/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss script. | `pingouin-analyst` |
+| 37 | `partial` | International Journal of Psychophysiology | [Frenken 2018 registered report](https://doi.org/10.1016/j.ijpsycho.2018.01.012) | [OSF](https://osf.io/wnbqg/) | Reproduce one main inferential result from the published Registered Report using the shared data and spss, matlab script. | `pingouin-analyst` |
+| 38 | `partial` | Journal of Experimental Psychology: General | [Object-based encoding constrains storage in visual working memory](https://osf.io/wjr7u/) | [OSF](https://osf.io/wjr7u/) | Reproduce a core condition effect in visual working memory storage. | `pingouin-analyst` |
+| 39 | `verified` | Nature Human Behaviour | [Nature Human Behaviour Repro - Newson et al. (2025)](https://osf.io/2adxj/) | [OSF](https://osf.io/2adxj/) | Reproduce a reported correlation/robustness result from the shared spreadsheet and scripts. | `pingouin-analyst` |
+| 40 | `verified` | Nature Human Behaviour | [Robustness report: Arechar et al. (2023), Nature Human Behaviour](https://osf.io/7wgv2/) | [OSF](https://osf.io/7wgv2/) | Reproduce one robustness comparison using the shared CSV/R scripts. | `pingouin-analyst` |
+| 41 | `needs_manual_check` | Nature Human Behaviour | [Protracted development of gaze behavior](https://doi.org/10.5281/zenodo.15672966) | [Zenodo](https://zenodo.org/records/15672966) | If scripts are present, reproduce one age/development effect in gaze behavior. | `pingouin-analyst` |
+| 42 | `needs_manual_check` | 心理学报 | [汉语发展性阅读障碍儿童的正字法工作记忆加工缺陷](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 从研究问题出发，复原阅读障碍儿童与对照组在正字法工作记忆任务上的核心差异分析。 | `pingouin-analyst` |
+| 43 | `needs_manual_check` | 心理学报 | [对立证据和因果关系强度对信念固着的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 根据研究问题重建对立证据和因果关系强度对信念固着的析因实验分析。 | `pingouin-analyst` |
+| 44 | `needs_manual_check` | 心理学报 | [公益众筹中如何提高项目吸引力：项目图片情绪效价和内容信息的作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原图片情绪效价和内容信息对公益众筹项目吸引力的核心实验分析。 | `pingouin-analyst` |
+| 45 | `needs_manual_check` | 心理学报 | [中文句子产生中语义和音韵编码的时间进程及交互作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 从研究问题出发复原语义/音韵编码时间进程的眼动或行为指标分析。 | `pingouin-analyst` |
+| 46 | `needs_manual_check` | 心理学报 | [算术原则知识在成人数学认知中的作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原算术原则知识与成人数学认知表现之间的核心关系或组间差异分析。 | `pingouin-analyst` |
+| 47 | `needs_manual_check` | 心理学报 | [编码方式和材料类型对不同年龄组项目再认和联结再认年老化的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原编码方式、材料类型和年龄组对项目/联结再认的核心混合设计分析。 | `pingouin-analyst` |
+| 48 | `needs_manual_check` | 心理学报 | [社会阶层与公平规范的关系：心理权利的中介作用](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原社会阶层、心理权利与公平规范之间的中介分析。 | `pingouin-analyst` |
+| 49 | `needs_manual_check` | 心理学报 | [工作记忆训练迁移效应的边界条件](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原训练组与控制组在前后测迁移任务上的核心交互分析。 | `pingouin-analyst` |
+| 50 | `needs_manual_check` | 心理学报 | [情绪刺激对注意捕获或认知控制的影响](https://www.scidb.cn/en/psych) | [ScienceDB/Psychological Science Data Bank](https://www.scidb.cn/en/psych) | 复原情绪条件对注意或认知控制任务反应时/正确率的核心分析。 | `pingouin-analyst` |
 
 ## Full Evidence Fields
 
@@ -86,7 +86,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -105,7 +105,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -124,7 +124,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R, spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -143,7 +143,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -162,7 +162,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -181,7 +181,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -200,7 +200,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared JASP script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -219,7 +219,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R, spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -238,7 +238,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared matlab script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -257,7 +257,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -276,7 +276,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -295,7 +295,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: mean comparison
-- Pingouin route: `pg-mean-tests`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -314,7 +314,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared JASP script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -333,7 +333,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -352,7 +352,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -371,7 +371,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -390,7 +390,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -409,7 +409,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -428,7 +428,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -447,7 +447,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -466,7 +466,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -485,7 +485,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -504,7 +504,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -523,7 +523,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -542,7 +542,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -561,7 +561,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R, spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -580,7 +580,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -599,7 +599,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -618,7 +618,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -637,7 +637,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -656,7 +656,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -675,7 +675,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -694,7 +694,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -713,7 +713,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared R script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -732,7 +732,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -751,7 +751,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -770,7 +770,7 @@ Total candidates: 50
 - Data analysis plan: Use the shared spss, matlab script to identify the target model/test; translate to Pingouin where in scope.
 - Result interpretation target: Compare the reproduced result with the paper's reported conclusion; flag effect direction, uncertainty, and overclaiming.
 - Analysis type: reproduce main inferential result
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -789,7 +789,7 @@ Total candidates: 50
 - Data analysis plan: Use shared code to identify the reported condition effect; translate ANOVA/mean tests to Pingouin if in scope.
 - Result interpretation target: Explain whether the reproduced condition effect supports object-based storage constraints.
 - Analysis type: visual working-memory group/condition analysis
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `partial`
@@ -808,7 +808,7 @@ Total candidates: 50
 - Data analysis plan: Reproduce the correlation/robustness result and check multiple-comparison correction.
 - Result interpretation target: Assess whether the reproduced correlation supports the stated behavioral conclusion.
 - Analysis type: correlation / robustness analysis
-- Pingouin route: `pg-correlations`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -827,7 +827,7 @@ Total candidates: 50
 - Data analysis plan: Reproduce one reported robustness comparison; route to Pingouin only if the model is ANOVA/correlation/mean-test compatible.
 - Result interpretation target: Explain whether the robustness result preserves or weakens the original claim.
 - Analysis type: robustness / model comparison
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `verified`
@@ -846,7 +846,7 @@ Total candidates: 50
 - Data analysis plan: Identify one age/development effect; use ANOVA/correlation/regression depending on paper script.
 - Result interpretation target: Interpret whether the reproduced result supports protracted gaze-behavior development.
 - Analysis type: developmental gaze-behavior analysis
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: English
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -865,7 +865,7 @@ Total candidates: 50
 - Data analysis plan: 优先复现组间差异、条件主效应或交互；根据设计路由到 t 检验、ANOVA 或混合 ANOVA。
 - Result interpretation target: 解释结果是否支持发展性阅读障碍的正字法工作记忆缺陷解释，并避免因果过度推断。
 - Analysis type: group comparison / cognitive-developmental analysis
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -884,7 +884,7 @@ Total candidates: 50
 - Data analysis plan: 复现核心主效应/交互效应；检查方差齐性、重复测量结构和事后比较。
 - Result interpretation target: 解释对立证据与因果强度如何共同影响信念固着，区分统计显著与理论支持。
 - Analysis type: factorial experiment / interaction
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -903,7 +903,7 @@ Total candidates: 50
 - Data analysis plan: 复现主效应/交互；若论文含中介，检查 Pingouin mediation 是否适用。
 - Result interpretation target: 解释哪些图片/内容组合提高项目吸引力，并避免把实验情境外推过度。
 - Analysis type: factorial experiment / mediation possible
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -922,7 +922,7 @@ Total candidates: 50
 - Data analysis plan: Pingouin 可用于简化的重复测量 ANOVA/相关分析；若原文为混合效应模型，应标记超出 Pingouin 完整范围。
 - Result interpretation target: 解释时间窗效应是否支持语义与音韵编码的顺序或交互模型。
 - Analysis type: psycholinguistic repeated-measures analysis
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -941,7 +941,7 @@ Total candidates: 50
 - Data analysis plan: 根据论文脚本复现相关、回归或条件比较；检查异常值和测验信度。
 - Result interpretation target: 解释算术原则知识与数学认知表现的关联强度及其理论含义。
 - Analysis type: cognitive task mean comparison / regression
-- Pingouin route: `pg-regression-mediation`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -960,7 +960,7 @@ Total candidates: 50
 - Data analysis plan: 复现混合 ANOVA；检查被试 ID、长表格式、球形性和事后比较校正。
 - Result interpretation target: 解释交互结果是否支持特定编码方式缓解或放大记忆老化差异。
 - Analysis type: mixed ANOVA / aging cognition
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -979,7 +979,7 @@ Total candidates: 50
 - Data analysis plan: 复现回归/中介分析；检查量表信度、缺失值、协变量和因果语言限制。
 - Result interpretation target: 解释中介效应是否支持理论路径，并明确相关/横断数据的因果限制。
 - Analysis type: mediation / regression
-- Pingouin route: `pg-regression-mediation`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -998,7 +998,7 @@ Total candidates: 50
 - Data analysis plan: 复现组别 x 时间混合 ANOVA；检查基线差异、缺失/脱落和多重比较。
 - Result interpretation target: 解释是否存在训练迁移效应及其边界条件，避免把练习效应误解为广泛迁移。
 - Analysis type: pre-post mixed design / training effect
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
@@ -1017,7 +1017,7 @@ Total candidates: 50
 - Data analysis plan: 复现重复测量 ANOVA 或配对比较；检查 RT 异常值剔除、正确试次筛选和多重比较。
 - Result interpretation target: 解释情绪效应是否支持注意捕获/控制资源理论。
 - Analysis type: repeated-measures ANOVA / reaction-time analysis
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Source language: Chinese
 - Benchmark level: full_chain_candidate
 - Verification: `needs_manual_check`
