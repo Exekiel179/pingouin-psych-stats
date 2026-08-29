@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "correctness": {"type": "string", "enum": ["A", "B", "tie"]},
+    "method_design": {"type": "string", "enum": ["A", "B", "tie"]},
+    "evidence_reporting": {"type": "string", "enum": ["A", "B", "tie"]},
+    "interpretation": {"type": "string", "enum": ["A", "B", "tie"]},
+    "usefulness": {"type": "string", "enum": ["A", "B", "tie"]},
+    "overall": {"type": "string", "enum": ["A", "B", "tie"]},
+    "reason": {"type": "string"}
+  },
+  "required": [
+    "correctness",
+    "method_design",
+    "evidence_reporting",
+    "interpretation",
+    "usefulness",
+    "overall",
+    "reason"
+  ]
+}

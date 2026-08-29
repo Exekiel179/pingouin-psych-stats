@@ -17,6 +17,8 @@ venv/
 benchmark/outputs/
 benchmark/real_paper_analysis_tasks/outputs/
 benchmark/strict_real_paper_benchmark/outputs/
+benchmark/comparison/runs/
+benchmark/comparison/runtime/
 
 # --- OS / editor cruft ---
 .DS_Store
