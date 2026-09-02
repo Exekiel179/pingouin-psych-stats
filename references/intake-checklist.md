@@ -1,6 +1,6 @@
 # Psychology Statistics Intake Checklist
 
-Use this checklist before routing a broad request. Ask only the missing items that materially affect the analysis; do not interrogate the user when the answer is already in the prompt or data.
+Use this checklist only for details that cannot be inferred from the request or data. Ask only what materially changes the analysis.
 
 ## Minimum Intake
 
@@ -11,7 +11,7 @@ Use this checklist before routing a broad request. Ask only the missing items th
 5. Unit of analysis: participant, trial, item, dyad, clinician rating, group/class.
 6. Dependency structure: independent, paired, repeated measures, nested, multiple raters.
 7. Missing-data rule: listwise deletion, pairwise deletion, imputation already done, or ask for screening.
-8. Planned versus exploratory comparisons.
+8. Planned versus exploratory comparisons when that distinction changes follow-up testing.
 9. Output language: Chinese, English, or bilingual.
 10. Deliverable format: Markdown, Word/docx, PDF, LaTeX, CSV tables, or Python notebook/script.
 11. Figure/table requirements: APA table, descriptive table, raincloud/box/violin/scatter/interaction plot, publication size.
@@ -19,24 +19,20 @@ Use this checklist before routing a broad request. Ask only the missing items th
 
 ## Ask Strategy
 
-If many items are missing, ask a compact form:
+If several method-critical items are missing and no data is available to inspect, ask a compact form:
 
 ```markdown
 请补充这些最关键的信息：
 1. 数据在哪里，或列名有哪些？
 2. 因变量、自变量/组别/时间点、被试 ID 分别是什么？
-3. 你要输出什么格式：Markdown / Word / PDF / LaTeX / 只要 Python 代码？
-4. 需要哪些图表：描述统计表 / APA 表 / 箱线图 / 散点图 / 交互图？
-5. 这是计划检验还是探索性分析？
+3. 你希望得到什么：简要结论 / 表格 / 图 / Word / LaTeX / Python 代码？
 ```
 
-If enough information exists, proceed and state assumptions in one line.
+Inspect supplied files before asking for columns, shape, or categories that are already visible. If enough information exists, proceed without a formal intake response and state only material assumptions.
 
-## Deliverable Routing
+## Output Routing
 
-- Markdown or chat summary -> `pg-reporting`.
-- Word/docx -> produce Markdown first and note conversion path; use a document skill only if available/requested.
-- PDF -> produce LaTeX/Markdown source first unless a PDF toolchain is present.
+- Markdown or chat summary -> `pingouin-analyst` report mode.
+- Word/docx or PDF -> use the host agent's available document tools.
 - LaTeX -> produce table/prose snippets and code blocks.
 - Figures -> generate Python plotting code; prefer seaborn/matplotlib unless the repo has a plotting standard.
-

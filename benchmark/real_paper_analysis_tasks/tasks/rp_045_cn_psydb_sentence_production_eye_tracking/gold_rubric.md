@@ -19,7 +19,7 @@ Max score: 100
 
 ## Expected Route
 
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Analysis type: psycholinguistic repeated-measures analysis
 - Benchmark level: `T3_full_chain`
 - Task status: `needs_file_verification`

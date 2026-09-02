@@ -17,7 +17,7 @@
 - Experimental design: 训练干预设计；需核验组别、前后测、任务类型和随机分配情况。
 - Analysis type: pre-post mixed design / training effect
 - Variables needed: 组别、时间、任务类型、表现指标、被试 ID。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

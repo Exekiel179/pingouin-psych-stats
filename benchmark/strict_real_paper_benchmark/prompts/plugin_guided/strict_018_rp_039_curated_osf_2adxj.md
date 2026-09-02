@@ -1,5 +1,5 @@
-Use `$pingouin-stat` and `$pg-analysis-approval`.
-Route to the smallest applicable Pingouin workflow. If the original script uses a method outside Pingouin scope, state that explicitly and give the closest safe Pingouin subset only if defensible.
+Use `$pingouin-analyst`.
+Inspect the local files, route to the smallest applicable Pingouin method, run the analysis, and organize the result. If the original script uses a method outside Pingouin scope, state that explicitly and use a Pingouin subset only when it still answers part of the question.
 
 You are completing a strict real-paper psychology benchmark task.
 

@@ -1,21 +1,11 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "pingouin-psych-stats",
-  "displayName": "Pingouin Psych Stats",
-  "description": "Small, safety-first Pingouin workflows for psychology statistics — assumption checks, S0–S5 supervision gates, reproducible Python, and APA-style reporting.",
-  "author": {
-    "name": "Local Research Tools"
-  },
+  "name": "pingouin-analyst",
+  "displayName": "Pingouin Analyst",
+  "description": "Conventional paper analysis and evidence-guided association discovery through one skill.",
+  "author": { "name": "Local Research Tools" },
   "homepage": "https://github.com/Exekiel179/pingouin-psych-stats",
   "repository": "https://github.com/Exekiel179/pingouin-psych-stats",
   "license": "MIT",
-  "keywords": [
-    "pingouin",
-    "psychology",
-    "statistics",
-    "anova",
-    "correlation",
-    "power",
-    "apa"
-  ]
+  "keywords": ["pingouin", "psychology", "statistics", "data-analysis", "apa"]
 }

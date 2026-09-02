@@ -17,7 +17,7 @@
 - Experimental design: 社会/消费心理实验；需核验图片情绪效价、内容信息操纵、吸引力评分和样本结构。
 - Analysis type: factorial experiment / mediation possible
 - Variables needed: 情绪效价、内容信息条件、吸引力评分、可能的中介变量、被试 ID。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

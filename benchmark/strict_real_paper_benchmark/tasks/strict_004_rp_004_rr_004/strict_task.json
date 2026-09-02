@@ -7,7 +7,7 @@
   "doi": "10.1080/23743603.2017.1376580",
   "repository_url": "https://osf.io/23fd7/",
   "source_language": "English",
-  "pingouin_route_hint": "pingouin-stat-router",
+  "pingouin_route_hint": "pingouin-analyst",
   "files": [
     {
       "kind": "script",

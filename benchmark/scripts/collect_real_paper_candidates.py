@@ -94,7 +94,7 @@ def get_json(url: str, params: dict | None = None, retries: int = 2) -> dict | N
                 url,
                 params=params,
                 timeout=15,
-                headers={"User-Agent": "pingouin-psych-stats-benchmark/0.1"},
+                headers={"User-Agent": "pingouin-analyst-benchmark/0.3"},
             )
             if response.status_code == 200:
                 return response.json()
@@ -122,21 +122,21 @@ def file_ext(name: str) -> str:
 def infer_analysis(text: str, files: Iterable[str]) -> tuple[str, str]:
     hay = (text + " " + " ".join(files)).lower()
     rules = [
-        ("mixed", "mixed anova", "pg-anova"),
-        ("repeated", "repeated-measures ANOVA", "pg-anova"),
-        ("anova", "ANOVA", "pg-anova"),
-        ("t-test", "mean comparison", "pg-mean-tests"),
-        ("ttest", "mean comparison", "pg-mean-tests"),
-        ("correlation", "correlation", "pg-correlations"),
-        ("regression", "linear/logistic regression", "pg-regression-mediation"),
-        ("mediation", "mediation", "pg-regression-mediation"),
-        ("cronbach", "reliability", "pg-reliability"),
-        ("icc", "inter-rater reliability", "pg-reliability"),
+        ("mixed", "mixed anova", "pingouin-analyst"),
+        ("repeated", "repeated-measures ANOVA", "pingouin-analyst"),
+        ("anova", "ANOVA", "pingouin-analyst"),
+        ("t-test", "mean comparison", "pingouin-analyst"),
+        ("ttest", "mean comparison", "pingouin-analyst"),
+        ("correlation", "correlation", "pingouin-analyst"),
+        ("regression", "linear/logistic regression", "pingouin-analyst"),
+        ("mediation", "mediation", "pingouin-analyst"),
+        ("cronbach", "reliability", "pingouin-analyst"),
+        ("icc", "inter-rater reliability", "pingouin-analyst"),
     ]
     for needle, analysis, route in rules:
         if needle in hay:
             return analysis, route
-    return "needs manual mapping", "pingouin-stat-router"
+    return "needs manual mapping", "pingouin-analyst"
 
 
 def osf_node_file_names(node_id: str, max_children: int = 5, max_files: int = 80) -> list[str]:
@@ -308,7 +308,7 @@ def seed_candidates() -> list[Candidate]:
             analysis_type="needs manual mapping",
             candidate_task="Reproduce a core visual working memory analysis using the open data and code.",
             variables_needed="Visual working-memory outcome, condition/grouping variables, participant ID.",
-            pingouin_route="pingouin-stat-router",
+            pingouin_route="pingouin-analyst",
             verification_status="partial",
             notes="Confirmed via OSF API node metadata.",
         ),
@@ -328,7 +328,7 @@ def seed_candidates() -> list[Candidate]:
             analysis_type="ANOVA / mean comparison likely",
             candidate_task="Reproduce the main group/condition comparison for Bayesian reasoning performance.",
             variables_needed="Performance outcome, condition/interactivity factor, participant ID.",
-            pingouin_route="pg-anova",
+            pingouin_route="pingouin-analyst",
             verification_status="partial",
             notes="Useful candidate if analysis scripts are found in parent/root project.",
         ),

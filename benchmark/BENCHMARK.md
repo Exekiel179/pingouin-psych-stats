@@ -1,16 +1,17 @@
-# Pingouin Plugin Mini Benchmark
+# Pingouin Analyst Capability Benchmark
 
 This benchmark compares two conditions in opencode:
 
 - `baseline`: the model receives only the task, data description, and dataset path.
-- `plugin_guided`: the model is instructed to use the local `$pingouin-stat` plugin guidance files.
+- `plugin_guided`: the model is instructed to use the local `$pingouin-analyst` guidance files.
 
-The purpose is to estimate differences in:
+The purpose is to compare completed analysis quality and effort:
 
 - Output correctness.
-- Failure rate.
+- Method and design identification.
+- Use of the supplied data and actual computed results.
 - Token/cost usage from `opencode stats`.
-- Statistical safety, including method choice, assumptions, and overclaiming.
+- Interpretation quality and manual revision required.
 
 ## Existing Sources Used
 
@@ -107,8 +108,8 @@ opencode export <sessionID> > benchmark\results\<sessionID>.json
 
 ## Interpretation
 
-This is a small benchmark, not a publication-grade evaluation. Treat it as a regression and usability test:
+This is a small task-level benchmark, not publication-grade evidence:
 
-- `plugin_guided` should reduce wrong-method failures and missing assumption checks.
+- `plugin_guided` should improve method choice, numerical reporting, and useful result organization.
 - `plugin_guided` may spend more prompt tokens because it reads guidance files.
 - Net token efficiency should be judged by total completion attempts, failures, and revisions, not prompt size alone.

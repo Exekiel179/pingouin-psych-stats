@@ -17,7 +17,7 @@
 - Experimental design: 中文认知/发展心理实验；需核验被试分组、任务条件、因变量和是否有重复测量。
 - Analysis type: group comparison / cognitive-developmental analysis
 - Variables needed: 组别、任务条件、正确率/反应时/记忆表现、被试 ID。
-- Planned Pingouin route: `pg-anova`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

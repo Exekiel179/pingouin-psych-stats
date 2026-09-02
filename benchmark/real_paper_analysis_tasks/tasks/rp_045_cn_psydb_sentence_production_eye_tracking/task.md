@@ -17,7 +17,7 @@
 - Experimental design: 心理语言学实验；需核验项目/被试双随机结构、时间窗、条件和重复测量因素。
 - Analysis type: psycholinguistic repeated-measures analysis
 - Variables needed: 语义条件、音韵条件、时间窗、眼动/反应指标、被试 ID、项目 ID。
-- Planned Pingouin route: `pingouin-stat-router`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

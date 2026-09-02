@@ -17,7 +17,7 @@
 - Experimental design: Inspect paper and repository for participant structure, treatment/condition variables, and outcome.
 - Analysis type: robustness / model comparison
 - Variables needed: Outcome and model specification from Fig1 or supplement script.
-- Planned Pingouin route: `pingouin-stat-router`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

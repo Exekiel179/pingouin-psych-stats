@@ -49,7 +49,7 @@ Use three task levels.
 - `T2_analysis_reproduction`: Given data and scripts/codebook, reproduce one target result with Pingouin where appropriate.
 - `T3_full_chain`: Given paper context plus data, produce design summary, analysis code, result table, APA/Chinese report, and limitations.
 
-For plugin benchmarking, `T3_full_chain` is the most useful because it tests whether `$pingouin-stat` reduces wrong-method routing and interpretation errors.
+For plugin benchmarking, `T3_full_chain` is the most useful because it tests whether `$pingouin-analyst` reduces wrong-method routing and interpretation errors.
 
 ## Scoring Rubric
 
@@ -97,7 +97,7 @@ For each candidate selected for executable benchmark use:
 6. Write a gold answer with expected method, assumptions, core numeric values, and interpretation.
 7. Run both conditions:
    - baseline prompt without plugin guidance
-   - plugin-guided prompt requiring `$pingouin-stat`
+   - plugin-guided prompt requiring `$pingouin-analyst`
 8. Score with the full-chain rubric and record token/cost/failure data.
 
 ## Current Limitations
@@ -106,4 +106,3 @@ For each candidate selected for executable benchmark use:
 - The strongest evidence is for OSF Registered Reports; Chinese ScienceDB/PsyDB entries require manual file-level verification.
 - Some original scripts are R, SPSS, JASP, MATLAB, or mixed-effects workflows; Pingouin may only reproduce simplified or subset analyses.
 - For psycholinguistic and trial-level data, mixed-effects models may be the correct method; those should be marked as outside full Pingouin scope rather than forced into ANOVA.
-

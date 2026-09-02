@@ -1,131 +1,63 @@
-# Pingouin Psych Stats Tutorial
+# Pingouin Analyst Tutorial
 
-这是一份从安装到完成一次可归档心理统计分析的简明教程。
-
-## 1. 安装
-
-先安装 Pingouin：
+## 1. Install
 
 ```bash
-pip install pingouin pandas numpy
+python3 -m pip install pingouin pandas numpy
 ```
 
-在 Claude Code 中安装插件：
+Claude Code:
 
 ```text
 /plugin marketplace add Exekiel179/pingouin-psych-stats
-/plugin install pingouin-psych-stats@pingouin-stats
+/plugin install pingouin-analyst@pingouin-analyst
 ```
 
-Codex 或其他智能体可以直接指向仓库目录；它们会读取 `.codex-plugin/plugin.json` 和 `skills/`。
+Codex or another skill-aware agent can load this repository and discover `skills/` through the plugin manifest.
 
-## 2. 一键运行
+When upgrading an existing installation, refresh the plugin from the same configured marketplace and start a new agent thread before testing the new commands.
 
-Claude Code 使用：
+## 2. Run an Analysis
+
+Use `/pg-analyze` and include the data path, research question, key variables, and desired output when known.
 
 ```text
-/pg-workflow
+/pg-analyze
+数据在 data/anxiety.csv。score 是焦虑得分，time 有 pre/post，id 是被试编号。
+比较前后变化，给我描述统计、配对检验、效应量、中文结果和一张图。
 ```
 
-Codex 或其他支持 skills 的智能体使用：
+The agent will inspect the file, confirm the paired structure, create a complete analysis project under the current working directory, run `src/analyze.py`, and save source tables, an informative main figure, and a complete standalone `report/results.md`. The report documents the data, method, descriptive and inferential results, uncertainty, figure interpretation, limitations, and reproducibility. It asks only when a missing detail changes the method.
+
+## 3. Run an Exploratory Analysis
 
 ```text
-Use pg-workflow to analyze my psychology dataset.
+/pg-explore
+在压力、睡眠和情绪变量中寻找稳定关联候选。
+限定变量和关联范围，综合效应量、区间、多重校正与稳健性结果，并输出候选证据矩阵。
 ```
 
-建议同时提供：数据路径、研究问题、因变量、组别/时间变量、被试 ID、协变量和期望输出格式。
+Explore mode is evidence-guided association discovery. It evaluates a bounded association family using magnitude, uncertainty, multiplicity-adjusted evidence, and justified stability checks, while preserving null and contradictory results. It produces transparent candidate labels for follow-up research. Same-dataset stability is not replication, so the report states what requires independent data or a prespecified confirmation. `/pg-analyze` remains the right choice for ordinary complete analyses.
 
-## 3. 工作流会做什么
-
-```text
-Intake → Screen → Analyze → Approve → Report → Archive
-```
-
-插件会先澄清设计，再检查数据形态和假设，选择 Pingouin 函数，保存可运行代码和数值结果，执行 S0–S5 审批，最后生成报告并归档。
-
-## 4. 其他公开命令
-
-主流程阶段由 `pg-workflow` 内部执行，不需要分别暴露。常用辅助命令：
-
-```text
-/pg-method
-我有三个独立组，比较抑郁得分，应该用什么检验？
-```
+## 4. Format Existing Results
 
 ```text
 /pg-report
-把当前 Pingouin 结果写成 APA 中文结果，并保留效应量和置信区间。
+把刚才的 ANOVA 与 Games-Howell 输出整理成 APA 中文结果和 Markdown 表格。
 ```
 
-## 5. 直接调用专业 skill
+`/pg-report` uses existing numerical output. In a generated analysis project it reads `outputs/tables/`, integrates relevant material from `outputs/figures/`, and updates the complete `report/results.md`; it can also create a requested Word, PDF, LaTeX, CSV, table, figure, or concise result paragraph. It does not invent missing statistics.
 
-当研究设计已经明确时，可以直接调用：
+## 5. What Remains Automatic
 
-```text
-$pg-anova
-$pg-correlations
-$pg-regression-mediation
-$pg-reliability
-$pg-power
-$pg-bayesian
-$pg-multivariate
-$pg-nonparametric
-$pg-categorical
-```
+- relevant missingness and group-size checks;
+- subject-ID checks for paired or repeated data;
+- Welch, sphericity, and multiplicity corrections when the selected method needs them;
+- effect sizes and confidence intervals when available;
+- concise warnings when the design is outside Pingouin.
 
-不确定方法时，使用 `$pingouin-stat-router`；需要完整、可恢复流程时，使用 `$pg-workflow`。
+These are part of doing the analysis correctly, not a separate approval workflow.
 
-## 6. 归档位置
+## 6. Evaluate Analysis Quality
 
-每次分析保存在：
-
-```text
-archive/analysis-runs/<run-id>/
-├── analysis.py
-├── screening.json
-├── results/
-├── reports/
-├── figures/
-├── audit.md
-└── run-manifest.json
-```
-
-状态和产物由 `scripts/workflow_engine.py` 管理，不要手动修改 manifest 状态。原始受试者数据默认不会被复制到归档目录。
-
-## 7. 运行模板和检查
-
-打印一个 Pingouin 代码模板：
-
-```bash
-python scripts/pingouin_template.py rm-anova
-```
-
-检查插件和 Pingouin API：
-
-```bash
-python scripts/run_skill_quality_checks.py
-```
-
-当前检查包含函数签名、分析调用、路由、插件表面、状态机和静态预算检查。
-
-## 8. 升级
-
-Claude Code：
-
-```text
-/plugin marketplace update pingouin-stats
-/plugin update pingouin-psych-stats@pingouin-stats
-```
-
-Codex 本地仓库：
-
-```bash
-cd F:/plugins/pingouin-psych-stats
-git pull origin main
-```
-
-升级后重启智能体或重新开启会话。
-
-## 9. 不适用的设计
-
-当任务需要随机斜率混合效应模型、SEM、多层中介、计数模型、生存分析或复杂抽样权重时，插件会建议使用 statsmodels、R/lme4 或其他专门工具，而不会强行套用 Pingouin。
+Use the tasks under `benchmark/` to compare completed analyses with and without `pingouin-analyst`. Evaluate method choice, use of the supplied data, numerical correctness, interpretation, and how much manual editing the result still needs.

@@ -75,7 +75,7 @@ def get_json(url: str, params: dict | None = None, retries: int = 3) -> dict | N
                 url,
                 params=params,
                 timeout=30,
-                headers={"User-Agent": "pingouin-psych-stats-source-downloader/0.1"},
+                headers={"User-Agent": "pingouin-analyst-source-downloader/0.3"},
             )
             if r.status_code == 200:
                 return r.json()
@@ -101,7 +101,7 @@ def should_download(name: str, size: int | None, max_mb: float) -> tuple[bool, s
 
 def download_file(url: str, path: Path, max_mb: float) -> tuple[bool, str, int]:
     try:
-        with requests.get(url, stream=True, timeout=60, headers={"User-Agent": "pingouin-psych-stats-source-downloader/0.1"}) as r:
+        with requests.get(url, stream=True, timeout=60, headers={"User-Agent": "pingouin-analyst-source-downloader/0.3"}) as r:
             if r.status_code != 200:
                 return False, f"http_{r.status_code}", 0
             total = 0
@@ -208,7 +208,7 @@ def save_web_snapshot(url: str, out_dir: Path) -> dict:
     if parsed.scheme and parsed.netloc:
         jina_url = "https://r.jina.ai/" + url
     try:
-        r = requests.get(jina_url, timeout=40, headers={"User-Agent": "pingouin-psych-stats-source-downloader/0.1"})
+        r = requests.get(jina_url, timeout=40, headers={"User-Agent": "pingouin-analyst-source-downloader/0.3"})
         snapshot.write_text(r.text, encoding="utf-8", errors="replace")
         return {"status": f"snapshot_http_{r.status_code}", "path": str(snapshot.relative_to(DATASET))}
     except requests.RequestException as exc:

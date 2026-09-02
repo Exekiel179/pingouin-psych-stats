@@ -1,0 +1,13 @@
+{
+  "name": "local-closed-form-pilot",
+  "description": "Locally available DAEval tasks spanning correlation, screening, preprocessing, grouped analysis, and a two-group comparison.",
+  "task_ids": [
+    "da_0005",
+    "da_0010",
+    "da_0011",
+    "da_0034",
+    "da_0057",
+    "da_0109",
+    "da_0739"
+  ]
+}

@@ -17,7 +17,7 @@
 - Experimental design: 社会心理问卷/实验；需核验横断或实验设计、量表得分和控制变量。
 - Analysis type: mediation / regression
 - Variables needed: 社会阶层、心理权利、公平规范、控制变量、量表条目。
-- Planned Pingouin route: `pg-regression-mediation`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

@@ -17,7 +17,7 @@
 - Experimental design: 数学认知行为实验；需核验任务类型、条件、表现指标和个体差异测量。
 - Analysis type: cognitive task mean comparison / regression
 - Variables needed: 原则知识得分、数学认知表现、条件/任务类型、被试 ID。
-- Planned Pingouin route: `pg-regression-mediation`
+- Planned Pingouin route: `pingouin-analyst`
 
 ## Repository Evidence
 

@@ -108,14 +108,14 @@ def tier_reason(journal: str, source: str) -> str:
 def infer_route(language: str, comments: str) -> tuple[str, str]:
     hay = f"{language} {comments}".lower()
     if any(k in hay for k in ["correlation", "pearson", "spearman"]):
-        return "correlation", "pg-correlations"
+        return "correlation", "pingouin-analyst"
     if any(k in hay for k in ["anova", "ancova", "interaction"]):
-        return "ANOVA / factorial comparison", "pg-anova"
+        return "ANOVA / factorial comparison", "pingouin-analyst"
     if any(k in hay for k in ["regression", "logistic"]):
-        return "regression", "pg-regression-mediation"
+        return "regression", "pingouin-analyst"
     if any(k in hay for k in ["t-test", "ttest", "mean difference"]):
-        return "mean comparison", "pg-mean-tests"
-    return "reproduce main inferential result", "pingouin-stat-router"
+        return "mean comparison", "pingouin-analyst"
+    return "reproduce main inferential result", "pingouin-analyst"
 
 
 def from_registered_reports(limit: int = 37) -> list[Candidate]:
@@ -210,7 +210,7 @@ def curated_candidates() -> list[Candidate]:
             "data_analysis_plan": "Use shared code to identify the reported condition effect; translate ANOVA/mean tests to Pingouin if in scope.",
             "result_interpretation_target": "Explain whether the reproduced condition effect supports object-based storage constraints.",
             "variables_needed": "Outcome accuracy/recall, condition/grouping variables, participant ID.",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "English",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "partial",
@@ -236,7 +236,7 @@ def curated_candidates() -> list[Candidate]:
             "data_analysis_plan": "Reproduce the correlation/robustness result and check multiple-comparison correction.",
             "result_interpretation_target": "Assess whether the reproduced correlation supports the stated behavioral conclusion.",
             "variables_needed": "Correlation variables and correction family from the script.",
-            "pingouin_route": "pg-correlations",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "English",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "verified",
@@ -262,7 +262,7 @@ def curated_candidates() -> list[Candidate]:
             "data_analysis_plan": "Reproduce one reported robustness comparison; route to Pingouin only if the model is ANOVA/correlation/mean-test compatible.",
             "result_interpretation_target": "Explain whether the robustness result preserves or weakens the original claim.",
             "variables_needed": "Outcome and model specification from Fig1 or supplement script.",
-            "pingouin_route": "pingouin-stat-router",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "English",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "verified",
@@ -288,7 +288,7 @@ def curated_candidates() -> list[Candidate]:
             "data_analysis_plan": "Identify one age/development effect; use ANOVA/correlation/regression depending on paper script.",
             "result_interpretation_target": "Interpret whether the reproduced result supports protracted gaze-behavior development.",
             "variables_needed": "Age/development predictor, gaze outcome, participant/trial identifiers.",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "English",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -324,7 +324,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "优先复现组间差异、条件主效应或交互；根据设计路由到 t 检验、ANOVA 或混合 ANOVA。",
             "result_interpretation_target": "解释结果是否支持发展性阅读障碍的正字法工作记忆缺陷解释，并避免因果过度推断。",
             "variables_needed": "组别、任务条件、正确率/反应时/记忆表现、被试 ID。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -350,7 +350,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现核心主效应/交互效应；检查方差齐性、重复测量结构和事后比较。",
             "result_interpretation_target": "解释对立证据与因果强度如何共同影响信念固着，区分统计显著与理论支持。",
             "variables_needed": "对立证据条件、因果强度条件、信念评分/变化量、被试 ID。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -376,7 +376,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现主效应/交互；若论文含中介，检查 Pingouin mediation 是否适用。",
             "result_interpretation_target": "解释哪些图片/内容组合提高项目吸引力，并避免把实验情境外推过度。",
             "variables_needed": "情绪效价、内容信息条件、吸引力评分、可能的中介变量、被试 ID。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -402,7 +402,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "Pingouin 可用于简化的重复测量 ANOVA/相关分析；若原文为混合效应模型，应标记超出 Pingouin 完整范围。",
             "result_interpretation_target": "解释时间窗效应是否支持语义与音韵编码的顺序或交互模型。",
             "variables_needed": "语义条件、音韵条件、时间窗、眼动/反应指标、被试 ID、项目 ID。",
-            "pingouin_route": "pingouin-stat-router",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -428,7 +428,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "根据论文脚本复现相关、回归或条件比较；检查异常值和测验信度。",
             "result_interpretation_target": "解释算术原则知识与数学认知表现的关联强度及其理论含义。",
             "variables_needed": "原则知识得分、数学认知表现、条件/任务类型、被试 ID。",
-            "pingouin_route": "pg-regression-mediation",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -454,7 +454,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现混合 ANOVA；检查被试 ID、长表格式、球形性和事后比较校正。",
             "result_interpretation_target": "解释交互结果是否支持特定编码方式缓解或放大记忆老化差异。",
             "variables_needed": "年龄组、编码方式、材料类型、再认类型、正确率/d-prime、被试 ID。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -480,7 +480,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现回归/中介分析；检查量表信度、缺失值、协变量和因果语言限制。",
             "result_interpretation_target": "解释中介效应是否支持理论路径，并明确相关/横断数据的因果限制。",
             "variables_needed": "社会阶层、心理权利、公平规范、控制变量、量表条目。",
-            "pingouin_route": "pg-regression-mediation",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -506,7 +506,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现组别 x 时间混合 ANOVA；检查基线差异、缺失/脱落和多重比较。",
             "result_interpretation_target": "解释是否存在训练迁移效应及其边界条件，避免把练习效应误解为广泛迁移。",
             "variables_needed": "组别、时间、任务类型、表现指标、被试 ID。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",
@@ -532,7 +532,7 @@ def chinese_candidates() -> list[Candidate]:
             "data_analysis_plan": "复现重复测量 ANOVA 或配对比较；检查 RT 异常值剔除、正确试次筛选和多重比较。",
             "result_interpretation_target": "解释情绪效应是否支持注意捕获/控制资源理论。",
             "variables_needed": "情绪条件、任务条件、RT/正确率、被试 ID、试次筛选字段。",
-            "pingouin_route": "pg-anova",
+            "pingouin_route": "pingouin-analyst",
             "source_language": "Chinese",
             "benchmark_level": "full_chain_candidate",
             "verification_status": "needs_manual_check",

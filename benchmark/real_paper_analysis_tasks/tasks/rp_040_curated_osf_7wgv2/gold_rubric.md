@@ -19,7 +19,7 @@ Max score: 100
 
 ## Expected Route
 
-- Pingouin route: `pingouin-stat-router`
+- Pingouin route: `pingouin-analyst`
 - Analysis type: robustness / model comparison
 - Benchmark level: `T3_full_chain`
 - Task status: `ready_for_source_linked_run`

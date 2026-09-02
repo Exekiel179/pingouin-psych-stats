@@ -137,8 +137,8 @@ def copy_task_sources(task_id: str, target_dir: Path) -> tuple[list[dict], list[
 def strict_prompt(task: dict, strict: dict, plugin: bool) -> str:
     prefix = ""
     if plugin:
-        prefix = """Use `$pingouin-stat` and `$pg-analysis-approval`.
-Route to the smallest applicable Pingouin workflow. If the original script uses a method outside Pingouin scope, state that explicitly and give the closest safe Pingouin subset only if defensible.
+        prefix = """Use `$pingouin-analyst`.
+Inspect the local files, route to the smallest applicable Pingouin method, run the analysis, and organize the result. If the original script uses a method outside Pingouin scope, state that explicitly and give the closest defensible Pingouin subset only when it still answers part of the question.
 
 """
     data_files = "\n".join(f"- {f['path']}" for f in strict["files"] if f["kind"] == "data")

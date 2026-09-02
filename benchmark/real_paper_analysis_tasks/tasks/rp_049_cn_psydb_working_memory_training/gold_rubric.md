@@ -19,7 +19,7 @@ Max score: 100
 
 ## Expected Route
 
-- Pingouin route: `pg-anova`
+- Pingouin route: `pingouin-analyst`
 - Analysis type: pre-post mixed design / training effect
 - Benchmark level: `T3_full_chain`
 - Task status: `needs_file_verification`
